@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Elpriskollen.Api/Elpriskollen.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Elpriskollen.Tests/Elpriskollen.Tests.csproj" />
+  </Folder>
+</Solution>

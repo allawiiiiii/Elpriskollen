@@ -1,0 +1,19 @@
+@Elpriskollen.Api_HostAddress = http://localhost:5245
+
+### Dagens elpriser i SE3 (Stockholm)
+GET {{Elpriskollen.Api_HostAddress}}/prices/today?area=SE3
+
+### Elpriser för ett visst datum i SE4 (Malmö)
+GET {{Elpriskollen.Api_HostAddress}}/prices/2026-12-01?area=SE4
+
+### Billigaste 3 timmarna från och med nu (t.ex. för att ladda bilen)
+GET {{Elpriskollen.Api_HostAddress}}/prices/cheapest?area=SE3&hours=3
+
+### Dagens statistik + jämförelse med förra veckan
+GET {{Elpriskollen.Api_HostAddress}}/prices/stats?area=SE3
+
+### Elpris och väder timme för timme
+GET {{Elpriskollen.Api_HostAddress}}/overview?area=SE1
+
+### Bara vädret
+GET {{Elpriskollen.Api_HostAddress}}/weather?area=SE4

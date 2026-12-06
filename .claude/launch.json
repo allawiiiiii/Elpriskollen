@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api",
+      "runtimeExecutable": "/usr/local/share/dotnet/dotnet",
+      "runtimeArgs": ["run", "--project", "src/Elpriskollen.Api", "--launch-profile", "http"],
+      "port": 5245
+    }
+  ]
+}
