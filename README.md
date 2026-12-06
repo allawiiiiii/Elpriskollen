@@ -1,6 +1,6 @@
 # Elpriskollen ⚡
 
-![CI](https://github.com/DITT-GITHUB-NAMN/Elpriskollen/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/allawiiiiii/Elpriskollen/actions/workflows/ci.yml/badge.svg)
 
 **När är det billigast att använda el?** Elpriskollen är ett REST-API i ASP.NET Core som hämtar
 svenska elpriser (per kvart, elområde SE1–SE4) och väderprognoser, sparar dem och räknar ut
@@ -61,7 +61,7 @@ GET /prices/cheapest?area=SE3&hours=3
 Kräver [.NET 10 SDK](https://dotnet.microsoft.com/download). Ingen databasserver behövs: SQLite-filen skapas automatiskt.
 
 ```bash
-git clone https://github.com/DITT-GITHUB-NAMN/Elpriskollen.git
+git clone https://github.com/allawiiiiii/Elpriskollen.git
 cd Elpriskollen
 dotnet run --project src/Elpriskollen.Api
 ```
